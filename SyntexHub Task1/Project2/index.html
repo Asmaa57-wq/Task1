@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <nav class="nav">
+        <h1 class="logo">MyProduct</h1>
+        <ul class="nav-links">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#cta">Get Started</a></li>
+        </ul>
+    </nav>
+
+    <div class="hero">
+        <h2>Welcome to MyProduct</h2>
+        <p>
+            A simple, efficient, and modern solution to streamline your workflow.
+        </p>
+        <a href="#cta" class="cta-btn">Get Started</a>
+    </div>
+</header>
+
+<section id="features" class="section section-light">
+    <h3>Features</h3>
+    <div class="features-grid">
+        <div class="feature-card">
+            <h4>Fast Performance</h4>
+            <p>Optimized for speed, ensuring smooth and reliable experience.</p>
+        </div>
+        <div class="feature-card">
+            <h4>Responsive Design</h4>
+            <p>Looks great on any device, from mobile to desktop screens.</p>
+        </div>
+        <div class="feature-card">
+            <h4>User Friendly</h4>
+            <p>Intuitive interface with easy navigation and minimal learning curve.</p>
+        </div>
+        <div class="feature-card">
+            <h4>Customizable</h4>
+            <p>Easily adapt to your workflow and personal preferences.</p>
+        </div>
+    </div>
+</section>
+
+<section id="cta" class="section hero-cta">
+    <h3>Ready to Get Started?</h3>
+    <p>Sign up today and improve your productivity instantly.</p>
+    <a href="#" class="cta-btn">Sign Up Now</a>
+</section>
+
+<footer class="footer">
+    <p>© 2026 MyProduct</p>
+</footer>
+
+<script>
+    // Smooth scroll
+    document.querySelectorAll('.nav-links a').forEach(link => {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            document.querySelector(this.getAttribute('href')).scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+    });
+</script>
+
+</body>
+</html>
